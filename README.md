@@ -1,3 +1,5 @@
+
+
 # conciseclock
 ![](https://img.shields.io/badge/gradle-v0.2.2-green.svg?style=flat-square)
 
@@ -29,7 +31,7 @@ This is custom can set start circle seekbar.
 2. `setPointerColor(int color)`
 3. `setInvaildColor(int color)`
 4. `setSelectColor(int color)`
-5. `setCenterTextColor(int color)`
+5. `setTextColor(int color)`
 
 #### size
 1. `setCenterTextSize(int size)`
